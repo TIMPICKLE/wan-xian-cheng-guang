@@ -49,7 +49,15 @@
 2. 用任意支持 PDF 的阅读器打开，单页查看，或设为双页跨页。全书右翻竖排：正文从右侧开始读，对白竖排从右列读到左列。
 3. 想快速浏览整本结构与画面，先看 [64 页联系表](book/联系表_64页.jpg)。
 4. 逐页预览在 [book/previews](book/previews/)；每一页是 1512 × 2150 的阅读级 JPEG 预览。
-5. 印刷 / 排版用文件（纯内文、3 mm 出血版、裁切标记版、封面展开版）见 [GitHub Releases](../../releases)；它们体积较大，不重复提交在 Git 历史中。
+5. 印刷 / 排版用文件（纯内文、3 mm 出血版、裁切标记版、封面展开版）见 [GitHub Releases v1.0](https://github.com/TIMPICKLE/wan-xian-cheng-guang/releases/tag/v1.0)；它们体积较大，不重复提交在 Git 历史中：
+
+   | Release 附件 | 内容 |
+   |---|---|
+   | `wanxian_interior_v1.0.pdf` | 纯内文 64 页，B6 128×182 mm，8-bit 灰度，300 dpi |
+   | `wanxian_interior_bleed_v1.0.pdf` | 内文印刷出血版，134×188 mm，含 3 mm 出血（TrimBox 128×182 mm） |
+   | `wanxian_interior_print_v1.0.pdf` | 内文裁切标记版，146×200 mm，矢量裁切标记与页边说明 |
+   | `wanxian_cover_spread_bleed_v1.0.pdf` | 封面展开出血版，267×188 mm，书脊按 5.0 mm 估算 |
+   | `wanxian_cover_spread_print_v1.0.pdf` | 封面展开裁切标记版，279×200 mm，含裁切标记、折线与书脊刻度 |
 
 > 说明：主书 PDF 的阅读顺序为 **封面 A（星夜竖题）→ P01 … P64 → 封底**。标题、对白、旁白、章扉文字与页码均已烘焙进最终页面；PDF 内附章节书签。
 
