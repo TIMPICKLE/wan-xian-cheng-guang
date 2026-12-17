@@ -1,0 +1,90 @@
+{
+  "work": "万线成光",
+  "subtitle": "三十夜，把散落的线织成光",
+  "author": "TIMPICKLE",
+  "version": "v1.0",
+  "edition_date": "2026-12",
+  "verified_date": "2026-12-17",
+  "verification_method": "Automated build verification (verify_book.py --mode full, 184 checks) plus independent PyMuPDF readback of the final PDF.",
+  "automated_checks": {
+    "passed": 184,
+    "failed": 0,
+    "ok": true
+  },
+  "inputs": {
+    "raw_art_pages": 64,
+    "lettered_pages": 64,
+    "lettered_pixels": [1512, 2150],
+    "dpi": 300,
+    "interior_mode": "8-bit DeviceGray",
+    "cover_mode": "DeviceRGB"
+  },
+  "released_main_pdf": {
+    "file": "万线成光_单行本_v1.0.pdf",
+    "pages": 66,
+    "page_order": "front cover A -> P01..P64 -> back cover",
+    "page_size_mm": [128, 182],
+    "bytes": 74960825,
+    "encrypted": false,
+    "needs_password": false,
+    "bookmarks_total": 74,
+    "bookmarks_top_level": 10,
+    "bookmarks_page_level": 64,
+    "jpeg_quality": 92,
+    "title": "万线成光",
+    "author": "TIMPICKLE",
+    "subject": "三十夜，把散落的线织成光｜定稿总装（P01–P64）｜封面A＋P01–P64＋封底（共66页）｜B6 128×182 mm｜300 dpi"
+  },
+  "full_build_artifacts": [
+    {"file": "wanxian_book_full.pdf", "pages": 66, "bytes": 74960825, "role": "main book: cover A + 64 interior pages + back cover"},
+    {"file": "wanxian_interior.pdf", "pages": 64, "bytes": 72744643, "role": "pure interior, B6, grayscale"},
+    {"file": "wanxian_interior_bleed.pdf", "pages": 64, "bytes": 73065903, "role": "interior with 3 mm bleed, 134×188 mm"},
+    {"file": "wanxian_interior_print.pdf", "pages": 64, "bytes": 73091132, "role": "interior bleed + crop marks + spine-free slug, 146×200 mm"},
+    {"file": "wanxian_cover_spread_bleed.pdf", "pages": 1, "bytes": 2340572, "role": "wrap cover spread with 3 mm bleed, 267×188 mm; spine 5.0 mm estimate"},
+    {"file": "wanxian_cover_spread_print.pdf", "pages": 1, "bytes": 2341132, "role": "wrap cover spread with bleed, crop marks and spine fold ticks, 279×200 mm"}
+  ],
+  "contact_sheet": {
+    "file": "联系表_64页.jpg",
+    "grid": "8×8",
+    "pixels": [2242, 3502],
+    "bytes": 2546108,
+    "source": "64 interior pages, thumbnails rendered from the final PDF build"
+  },
+  "previews": {
+    "count": 64,
+    "path": "book/previews/p01.jpg .. p64.jpg",
+    "pixels": [1512, 2150]
+  },
+  "art_review": {
+    "rounds": 2,
+    "pages_reviewed": 64,
+    "pass": 49,
+    "minor_handled_in_lettering": 14,
+    "spec_normalized_at_lettering": 1,
+    "redraw_required": 0,
+    "note": "P63 raw art was 1049×1499; normalized proportionally to the common lettering page at 300 dpi without stretching. MINOR items were bubble-tail/speaker attributions handled by lettering and documented internally."
+  },
+  "lettering": {
+    "pages": 64,
+    "dialogue_bubbles": 239,
+    "narration_errata_applied": [
+      "P48: 天亮了。桌角那只落灰的空画框，被他伸出的指尖碰了一下。",
+      "P55: 备用胸牌，被他放回了口袋最深处。"
+    ],
+    "note": "Some optional noise/label effects were deliberately omitted where density or legibility required; all required dialogue bubbles are present. P64's second crane line is disambiguated by the in-panel label 新纸鹤."
+  },
+  "production_notes": [
+    "B6 interior is 128×182 mm at 300 dpi; interior pages are 8-bit grayscale in the PDFs while cover and back cover remain RGB.",
+    "Bleed and crop-mark PDFs are derived from the trim pages; bleed extends the paper-edge color outward. They are review/prepress files for digital and small-print runs.",
+    "Cover spine width 5.0 mm is an estimate for 64 pages + 250 gsm card cover with lamination; confirm against printer paper stock before offset printing.",
+    "No ISBN, barcode, price or publisher imprint. No CMYK/ICC conversion or PDF/X claim is made.",
+    "The main PDF was produced locally and checked with PyMuPDF; it contains page images (lettering baked in) plus bookmarks and metadata. No real private data, credentials, account names or local paths are included in the released PDFs."
+  ],
+  "privacy": {
+    "raw_history_included": false,
+    "private_denylist_included": false,
+    "real_credentials_included": false,
+    "local_paths_included_in_release_docs": false,
+    "author_public_pen_name": "TIMPICKLE"
+  }
+}

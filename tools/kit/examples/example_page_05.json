@@ -1,0 +1,36 @@
+{
+  "page": 5,
+  "title": "EXAMPLE ONLY — 母题蒙太奇：天织机 / 圆环灯塔 / 勾选之书",
+  "layout": "three horizontal bands stacked vertically: a wide top panel, a wide middle panel, and a large wide bottom panel",
+  "panels": [
+    {
+      "position": "top, wide horizontal band",
+      "shot": "low-angle wide shot",
+      "beat": "The vast heavenly loom rising among clouds and constellations, its towering wooden frame strung with eight luminous threads, each rendered in a different gray tone and weave texture; the woven cloth at the beam turns into a row of glowing translucent report cards floating into the night sky, each card showing only abstract chart shapes — bar charts, line graphs, donut charts and sparklines.",
+      "cast": [
+        {"who": "luo", "action": "flying between the wooden shuttles like a weaver, trailing ribbons of light"}
+      ],
+      "bubble": 0
+    },
+    {
+      "position": "middle, wide horizontal band",
+      "shot": "dramatic wide shot",
+      "beat": "A lonely lighthouse on a black sea cliff at night, its lantern room transformed into a giant glowing ring-shaped medical imaging scanner gantry with a hollow center, concentric scanning rings pulsing outward as beams of light over the ocean; on the gallery below, one amber-orange warning beacon and one deep crimson-red emergency beacon flash; floating in the night sky beside the tower are two ornate hourglasses — a smaller one marked with the number 24 and a sun emblem, and a larger one marked with the number 48 and crescent-moon emblems.",
+      "cast": [],
+      "bubble": 0
+    },
+    {
+      "position": "bottom, large wide panel",
+      "shot": "intimate close still life",
+      "beat": "On an antique wooden desk lit by a small glass-shaded banker's desk lamp, an elegant riveted copper clockwork hand with small gears, articulated finger joints and a tiny wind-up key delicately turns the page of a thick open leather-bound book; the pages show only neat rows of hand-drawn check marks and ruled lines, and the turning page curls upward mid-flip; to the right stands an hourglass framed by a slender crescent moon, fine sand trickling inside.",
+      "cast": [],
+      "bubble": 0
+    }
+  ],
+  "extra_constraints": [
+    "The report cards in the top panel show only chart shapes — no words, no letters, no numbers on them.",
+    "The open book in the bottom panel shows only check marks and ruled lines — no words, no letters."
+  ],
+  "allow_numerals": ["24", "48"],
+  "notes_zh": "示例：演示纯母题/符号页（无主角、无气泡、无猫）与 allow_numerals 的用法；24/48 是 t5 m2 已实测可正确渲染的两个数字。仅作 golden example，不是正式第 5 页。"
+}

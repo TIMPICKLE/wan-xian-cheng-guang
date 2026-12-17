@@ -1,0 +1,52 @@
+{
+  "page": 4,
+  "title": "EXAMPLE ONLY — 试页 test_page_v1 的装配复刻",
+  "layout": "one wide horizontal band across the top, two tall narrow panels side by side in the middle row, and one large wide panel across the bottom",
+  "reading_note": "The middle row is read right to left: the right panel (the crane rising from the laptop) comes before the left panel (the close-up of Shen Du's face).",
+  "panels": [
+    {
+      "position": "top, wide horizontal band",
+      "shot": "wide establishing shot",
+      "beat": "Night interior of a small cluttered apartment, rain streaking the window with blurred city lights; warm desk lamp glow over a wooden desk with stacked books, a ceramic mug and a trailing pothos plant.",
+      "cast": [
+        {"who": "shendu", "action": "seen from behind, sitting at a desk typing on a laptop"},
+        {"who": "cat", "action": "curled up asleep on the desk beside the laptop"}
+      ],
+      "bubble": {"count": 1, "position": "upper left of the panel", "tail": "pointing toward Shen Du"}
+    },
+    {
+      "position": "middle right, tall panel",
+      "shot": "medium shot",
+      "beat": "A luminous white origami paper crane rising out of the dark laptop screen, trailing ribbons of light thread like a comet tail; the screen shows only abstract glowing horizontal bars.",
+      "cast": [
+        {"who": "luo", "action": "emerging from the laptop screen and rising into the dark air"}
+      ],
+      "bubble": {"count": 1, "position": "upper right of the panel", "tail": "pointing toward Luo"}
+    },
+    {
+      "position": "middle left, tall narrow panel",
+      "shot": "close-up",
+      "beat": "His face in three-quarter profile, eyes focused on the screen, round glasses reflecting horizontal lines of light from the laptop.",
+      "cast": [
+        {"who": "shendu", "action": "eyes focused on the screen, lips slightly parted"}
+      ],
+      "bubble": 0
+    },
+    {
+      "position": "bottom, large wide panel",
+      "shot": "wide medium shot",
+      "beat": "The glowing woven-paper crane hovering above his open upturned hand, trailing threads that weave a small star map in the dark air; outside the window the rainy city glows at night.",
+      "cast": [
+        {"who": "shendu", "action": "gazing up at the crane in quiet wonder, one hand raised with open palm"},
+        {"who": "luo", "action": "hovering above his open upturned hand, its ribbon threads weaving a small star map in the dark air"},
+        {"who": "cat", "action": "awake now, sitting beside the laptop and looking up at the crane"}
+      ],
+      "bubble": {"count": 1, "position": "upper right of the panel", "tail": "pointing toward Shen Du"}
+    }
+  ],
+  "extra_constraints": [
+    "The laptop screen in every panel shows only abstract glowing horizontal bars, never readable characters."
+  ],
+  "expected_bubble_total": 3,
+  "notes_zh": "示例：把 t3 试页 test_page_v1 的原始提示词改写成结构化输入；仅作装配器 golden example，不是正式第 4 页。"
+}

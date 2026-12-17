@@ -1,0 +1,20 @@
+{
+  "page": 1,
+  "title": "{{PAGE_TITLE}}",
+  "layout": "{{e.g. one wide horizontal panel across the top, two tall panels side by side in the middle row, and one large wide panel across the bottom}}",
+  "reading_note": "",
+  "panels": [
+    {
+      "position": "{{top, wide horizontal band}}",
+      "shot": "{{wide establishing shot}}",
+      "beat": "{{English: what happens in this panel — who, where, doing what, light source. Replace this placeholder.}}",
+      "cast": [
+        {"who": "shendu", "action": "{{optional English action phrase, e.g. seen from behind, typing on a laptop}}"}
+      ],
+      "bubble": {"count": 1, "position": "{{upper left of the panel}}", "tail": "pointing toward Shen Du"}
+    }
+  ],
+  "extra_constraints": [],
+  "allow_numerals": [],
+  "notes_zh": "复制本文件 → 填满并去掉所有 {{...}} 占位符 → 用 make_page_prompt.py validate 校验 → build 输出。"
+}

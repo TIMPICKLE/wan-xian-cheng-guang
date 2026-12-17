@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# local-only private material must never be committed
+private/
+denylist*.json
+.env
+.env.*
+credentials*
+.agent-teams/
+.session_digest/
+
+# build scratch (regenerate from tools)
+scratch/
+*.npy
+*.err
