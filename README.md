@@ -2,7 +2,7 @@
 
 ### AI 生成艺术制品档案 ｜ 原创漫画 · 设定 · 制作文本
 
-> 这个仓库是 **TIMPICKLE（T）的私有 AI 艺术制品档案**。
+> 这个仓库是 **TIMPICKLE（T）的公开 AI 艺术制品档案**。
 > 这里归档由作者提出方向、审美与价值标准，由 AI 创作代理（AgentTeams）协同完成、作者审定并署名的原创漫画及制作文本。
 
 ---
@@ -18,7 +18,7 @@
 
 - **作品档案**：[`works/wan-xian-cheng-guang/README.md`](works/wan-xian-cheng-guang/README.md)
 - **主书**：[`works/wan-xian-cheng-guang/book/万线成光_单行本_v1.0.pdf`](works/wan-xian-cheng-guang/book/万线成光_单行本_v1.0.pdf)（66 页：彩封 + 64 页正文 + 封底）
-- **印刷附件**：内文出血版、内文裁切版、封面展开出血/裁切版、纯内文 PDF 保留在私有 GitHub Release v1.0；档案中保留主书、封面字艺成品、逐页预览、剧本/设定与工具。
+- **印刷附件**：内文出血版、内文裁切版、封面展开出血/裁切版、纯内文 PDF 保存在本仓库的 GitHub Release v1.0；档案中保留主书、封面字艺成品、逐页预览、剧本/设定与工具。
 - **制作说明**：AI 协作生成的原创手作寓言漫画；角色、文字、图像与设定均为原创虚构。
 
 ### 02 ｜ 变爻 CHANGING LINES
@@ -55,7 +55,7 @@ works/
 - `story/` 或 `story/`+`research/`：剧本、世界观/规则、制作档案（公开资料调研仅保留脱敏版本）；
 - `tools/`：该作品制作过程中使用的代码与工具说明（仅代码按 MIT 许可）。
 
-旧作 v1.0 的印刷附件仍保存在同一私有仓库的 [GitHub Release v1.0](https://github.com/TIMPICKLE/wan-xian-cheng-guang/releases/tag/v1.0)；仓库已设置为私有，所有内容仅作者及获授权者可见。本归档不对外分发，不提供公开下载。
+旧作 v1.0 的印刷附件保存在本仓库的 [GitHub Release v1.0](https://github.com/TIMPICKLE/wan-xian-cheng-guang/releases/tag/v1.0)。本仓库与 Release 已公开，欢迎个人阅读、下载备份与分享本仓库链接；作品内容版权仍归作者所有，详见 [`CONTENT_LICENSE.md`](CONTENT_LICENSE.md)。
 
 ---
 
@@ -71,7 +71,7 @@ works/
 
 - **作品与角色、图像、文本、封面、PDF、排版**：© 2026 TIMPICKLE，保留所有权利（All Rights Reserved）。详见 [`CONTENT_LICENSE.md`](CONTENT_LICENSE.md)。
 - **仅代码与工具**：`works/*/tools/` 及其他明确标注为代码的文件按根目录 [`LICENSE`](LICENSE)（MIT）授权；该许可不自动适用于漫画画面、文本、设定、图像或版式。
-- 本仓库为私有归档；未经作者书面许可，不得复制、发行、改编、商用、二次分发，或用于机器学习/生成式 AI 模型的训练、微调与数据集建设。引用请注明作品名与作者 TIMPICKLE。
+- 本仓库为公开归档展示；未经作者书面许可，不得复制、发行、改编、商用、二次分发，或用于机器学习/生成式 AI 模型的训练、微调与数据集建设。欢迎个人在线阅读、分享仓库或主书链接、书评中适当引用；引用请注明作品名与作者 TIMPICKLE。
 
 ## 联系
 

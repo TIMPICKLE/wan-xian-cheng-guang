@@ -72,7 +72,7 @@ python -m b6duel inspect-pdf out/demo_check/pdf/wanxian_sample_book.pdf
 
 ## 7. 同仓 AI 艺术档案库迁移建议（草案；未动 `manga/09_release` 与远程）
 
-目标：把私有仓库 `TIMPICKLE/wan-xian-cheng-guang` 从单一旧作仓库整理为作品档案库，保留旧作历史与链接。
+目标：把 `TIMPICKLE/wan-xian-cheng-guang` 从单一旧作仓库整理为作品档案库，保留旧作历史与链接。
 
 ```
 README.md                         # 档案库总索引：作品表（题名/年份/规格/状态/入口）、制作管线说明、隐私声明
