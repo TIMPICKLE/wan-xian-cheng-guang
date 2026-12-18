@@ -1,0 +1,37 @@
+{
+  "page": 1,
+  "recto": true,
+  "raw": "../../../03_art/pilot/pilot_p1_source_street_yao_awakening_v2.png",
+  "out": "out/selftest_full.jpg",
+  "jpeg_quality": 94,
+  "unit": "raw",
+  "header": {
+    "show": true,
+    "text": "变爻　CHANGING LINES",
+    "note": "第一话　觉醒",
+    "outer": "auto",
+    "decor": "both",
+    "size": 24
+  },
+  "folio": {"show": true, "side": "auto", "format": "plain"},
+  "bubbles": [
+    {"id": "b1_top_right", "cx": 891, "cy": 84, "rx": 82, "ry": 67, "text": "快看上面！", "size": 40},
+    {"id": "b2_mid_left", "cx": 523, "cy": 465, "rx": 60, "ry": 57, "text": "来了！", "size": 38},
+    {"id": "b3_bottom_left", "cx": 168, "cy": 1038, "rx": 116, "ry": 95, "text": "听到了……卡牌在呼唤我！", "size": 46}
+  ],
+  "bigtext": [
+    {
+      "id": "shout_awaken",
+      "text": "觉醒吧——！",
+      "cx": 720, "cy": 925, "size": 126,
+      "font": "xingkai", "rotation": -6,
+      "gradient": ["#FFF1A8", "#FFB81F"], "shadow": true
+    }
+  ],
+  "ui": [
+    {"type": "phase", "turn": 3, "phase": "抽牌阶段", "x": 118, "y": 86, "unit": "page"},
+    {"type": "chain", "count": 1, "label": "卡牌发动", "card": "六臂机神", "x": 118, "y": 1782, "unit": "page"},
+    {"type": "card_plate", "name": "六臂机神", "latin": "HEXARCH", "atk": 2400, "def": 1800},
+    {"type": "lp", "who": "T", "old": 4000, "new": 2900, "delta": -1100}
+  ]
+}

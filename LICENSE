@@ -23,7 +23,8 @@ SOFTWARE.
 ---
 
 This license applies only to source code, build scripts and reusable software
-found in the `tools/` directory and other files explicitly marked as code.
-The manga work itself (script, illustrations, cover art, characters, world
-setting, typography, PDFs, previews and all other creative content) is NOT
-covered by this license and remains All Rights Reserved. See CONTENT_LICENSE.md.
+found in the `works/*/tools/` directories and other files explicitly marked as
+code. The manga and art works themselves (script, illustrations, cover art,
+characters, world setting, card texts, typography, PDFs, previews and all other
+creative content) are NOT covered by this license and remain All Rights Reserved.
+See CONTENT_LICENSE.md.
